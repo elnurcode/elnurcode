@@ -12,7 +12,7 @@
 
 ### 🚀 What I'm Working On
 
-- 🎵 Building Musira — a digital youth ecosystem.
+-  Building @Musira — a digital youth ecosystem. (@musirallc)
 - 💻 Developing full-stack applications.
 - 🔐 Exploring cybersecurity.
 - 🎧 Producing music and experimenting with sound.
