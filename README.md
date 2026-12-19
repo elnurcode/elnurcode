@@ -45,8 +45,8 @@
 - **Founder** — Musira | 2026 – Present
 - **Portfolio Manager** — FC Ingolstadt 04 | 2025 – 2026
 - **Board Member** — Shamkir PFC | 2024 – 2025
-- **Music Composer** — Independent | 2020 – 2024
-- **Audio Engineer** — Independent | 2020 – 2022
+- **Music Composer** — DistroKid LLC | 2020 – 2024
+- **Audio Engineer** — Distrokid LLC | 2020 – 2022
 
 ---
 
