@@ -120,21 +120,21 @@
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=elnurcode&theme=transparent&hide_border=true" />
 </p>
 
 ---
 
 ### 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=elnurcode&theme=github-compact&hide_border=true" width="100%" />
 
 ---
 
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/elnurcodE">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://musira.az">
